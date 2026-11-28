@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Smart Roster Manager</title><link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css"></head><body>
+<h1>Smart Roster Manager</h1>
+<div class="bar"><input type="month" id="mo" value="2026-12" onchange="setM(this.value)">
+<button class="p" onclick="gen(0);render()">Generate roster</button><button onclick="gen(1);render()">Regenerate (keep manual edits)</button>
+<button onclick="pub()" id="pb">Publish</button><span id="ps" class="mu"></span></div>
+<div class="st" id="st"></div>
+<div class="bar" id="tabs"></div>
+<div class="lg"><span class="W">W Working</span><span class="WO">WO Weekly off</span><span class="PH">PH Holiday</span><span class="L">L Leave</span><span class="CO">CO Comp-off</span><span class="X">X Brand closed</span><span class="mu">Click W/WO cell to toggle and lock (•)</span></div>
+<div class="g" id="grid" style="margin-top:8px"></div>
+<div class="box"><b>Handle a change</b> &nbsp;<select id="le"></select> <input type="date" id="ld"> <select id="lt"><option value="L">Planned leave</option><option value="CO">Comp-off</option></select>
+<button onclick="addL()">Apply change</button> <button onclick="demo()">Demo: Sunday leave for a sole resource</button><div id="imp"></div></div>
+<div class="box"><b>Rules and assignments</b> (no code change needed) <select id="rb" onchange="rr()"></select><div id="rc" style="margin-top:6px"></div></div>
+<div class="box"><b>Export</b> <button onclick="csv()">Copy roster as CSV</button> <span class="mu">Paste into Excel or Google Sheets</span><textarea id="ta" rows="2" style="width:100%;margin-top:6px"></textarea></div>
+<div class="box" id="ib"><b>Issues</b> <span class="mu">(errors block publishing; warnings are preferences)</span><div id="iss"></div></div>
+<details class="box"><summary><b>Assumptions and rules</b></summary><ul>
+<li>Calendars per brand-process: ALL (365 days), NOHOL (all days except public holidays), NOSUN (Sundays and public holidays off). Employee schedule is separate: weekly offs, leave and comp-offs.</li>
+<li>Hard rules: min staff on every open day, leave and locked edits respected, at most 6 consecutive working days (1 weekly off per 7 days). Soft rules: preferred off day, staggered offs within a brand, offs spread across the team.</li>
+<li>Closed days (X) and public holidays count as rest. Coverage rules come from the DATA at the top of the script (20 single-resource brands, 5 multi-resource brands, 33 employees, 4 pods). Beautique needs 2 staff on weekends. Employee 19 works across two brands.</li>
+<li>When a sole resource takes a weekly off on an open day, a pod buddy with the same process skill is auto-assigned as cross-cover (one brand per buddy per day, fewest covers first). Gaps caused by leave, or by manual edits, are not auto-covered: they stay as ERRORs with suggested fixes for the manager to decide.</li></ul></details>
+<script src="script.js"></script></body></html>

@@ -1,0 +1,862 @@
+{
+ "pods": [
+  {
+   "id": 0,
+   "name": "Alpha"
+  },
+  {
+   "id": 1,
+   "name": "Bravo"
+  },
+  {
+   "id": 2,
+   "name": "Charlie"
+  },
+  {
+   "id": 3,
+   "name": "Delta"
+  }
+ ],
+ "employees": [
+  {
+   "id": 0,
+   "name": "Aarav",
+   "pod": 0,
+   "is_lead": true,
+   "pref": 0
+  },
+  {
+   "id": 1,
+   "name": "Diya",
+   "pod": 1,
+   "is_lead": true,
+   "pref": null
+  },
+  {
+   "id": 2,
+   "name": "Rohan",
+   "pod": 2,
+   "is_lead": true,
+   "pref": null
+  },
+  {
+   "id": 3,
+   "name": "Priya",
+   "pod": 3,
+   "is_lead": true,
+   "pref": 6
+  },
+  {
+   "id": 4,
+   "name": "Kabir",
+   "pod": 0,
+   "is_lead": false,
+   "pref": null
+  },
+  {
+   "id": 5,
+   "name": "Ananya",
+   "pod": 1,
+   "is_lead": false,
+   "pref": null
+  },
+  {
+   "id": 6,
+   "name": "Vikram",
+   "pod": 2,
+   "is_lead": false,
+   "pref": 5
+  },
+  {
+   "id": 7,
+   "name": "Isha",
+   "pod": 3,
+   "is_lead": false,
+   "pref": null
+  },
+  {
+   "id": 8,
+   "name": "Arjun",
+   "pod": 0,
+   "is_lead": false,
+   "pref": null
+  },
+  {
+   "id": 9,
+   "name": "Meera",
+   "pod": 1,
+   "is_lead": false,
+   "pref": 4
+  },
+  {
+   "id": 10,
+   "name": "Rahul",
+   "pod": 2,
+   "is_lead": false,
+   "pref": null
+  },
+  {
+   "id": 11,
+   "name": "Sneha",
+   "pod": 3,
+   "is_lead": false,
+   "pref": null
+  },
+  {
+   "id": 12,
+   "name": "Karan",
+   "pod": 0,
+   "is_lead": false,
+   "pref": 3
+  },
+  {
+   "id": 13,
+   "name": "Pooja",
+   "pod": 1,
+   "is_lead": false,
+   "pref": null
+  },
+  {
+   "id": 14,
+   "name": "Nikhil",
+   "pod": 2,
+   "is_lead": false,
+   "pref": null
+  },
+  {
+   "id": 15,
+   "name": "Riya",
+   "pod": 3,
+   "is_lead": false,
+   "pref": 2
+  },
+  {
+   "id": 16,
+   "name": "Aditya",
+   "pod": 0,
+   "is_lead": false,
+   "pref": null
+  },
+  {
+   "id": 17,
+   "name": "Kavya",
+   "pod": 1,
+   "is_lead": false,
+   "pref": null
+  },
+  {
+   "id": 18,
+   "name": "Siddharth",
+   "pod": 2,
+   "is_lead": false,
+   "pref": 1
+  },
+  {
+   "id": 19,
+   "name": "Tanvi",
+   "pod": 3,
+   "is_lead": false,
+   "pref": null
+  },
+  {
+   "id": 20,
+   "name": "Manav",
+   "pod": 0,
+   "is_lead": false,
+   "pref": null
+  },
+  {
+   "id": 21,
+   "name": "Neha",
+   "pod": 1,
+   "is_lead": false,
+   "pref": 0
+  },
+  {
+   "id": 22,
+   "name": "Yash",
+   "pod": 2,
+   "is_lead": false,
+   "pref": null
+  },
+  {
+   "id": 23,
+   "name": "Shruti",
+   "pod": 3,
+   "is_lead": false,
+   "pref": null
+  },
+  {
+   "id": 24,
+   "name": "Dev",
+   "pod": 0,
+   "is_lead": false,
+   "pref": 6
+  },
+  {
+   "id": 25,
+   "name": "Anjali",
+   "pod": 1,
+   "is_lead": false,
+   "pref": null
+  },
+  {
+   "id": 26,
+   "name": "Harsh",
+   "pod": 2,
+   "is_lead": false,
+   "pref": null
+  },
+  {
+   "id": 27,
+   "name": "Nidhi",
+   "pod": 3,
+   "is_lead": false,
+   "pref": 5
+  },
+  {
+   "id": 28,
+   "name": "Varun",
+   "pod": 0,
+   "is_lead": false,
+   "pref": null
+  },
+  {
+   "id": 29,
+   "name": "Simran",
+   "pod": 1,
+   "is_lead": false,
+   "pref": null
+  },
+  {
+   "id": 30,
+   "name": "Om",
+   "pod": 2,
+   "is_lead": false,
+   "pref": 4
+  },
+  {
+   "id": 31,
+   "name": "Zoya",
+   "pod": 3,
+   "is_lead": false,
+   "pref": null
+  },
+  {
+   "id": 32,
+   "name": "Ishaan",
+   "pod": 0,
+   "is_lead": false,
+   "pref": null
+  }
+ ],
+ "brands": [
+  {
+   "id": 0,
+   "name": "Nykaro",
+   "pod": 0
+  },
+  {
+   "id": 1,
+   "name": "Bluefern",
+   "pod": 1
+  },
+  {
+   "id": 2,
+   "name": "Urbanloom",
+   "pod": 2
+  },
+  {
+   "id": 3,
+   "name": "Spicery",
+   "pod": 3
+  },
+  {
+   "id": 4,
+   "name": "Glowlab",
+   "pod": 0
+  },
+  {
+   "id": 5,
+   "name": "Kidoodle",
+   "pod": 1
+  },
+  {
+   "id": 6,
+   "name": "Fitbowl",
+   "pod": 2
+  },
+  {
+   "id": 7,
+   "name": "Zenmat",
+   "pod": 3
+  },
+  {
+   "id": 8,
+   "name": "Petonic",
+   "pod": 0
+  },
+  {
+   "id": 9,
+   "name": "Hearth",
+   "pod": 1
+  },
+  {
+   "id": 10,
+   "name": "Auralux",
+   "pod": 2
+  },
+  {
+   "id": 11,
+   "name": "Wanderkit",
+   "pod": 3
+  },
+  {
+   "id": 12,
+   "name": "Brewhaus",
+   "pod": 0
+  },
+  {
+   "id": 13,
+   "name": "Snugly",
+   "pod": 1
+  },
+  {
+   "id": 14,
+   "name": "Craftly",
+   "pod": 2
+  },
+  {
+   "id": 15,
+   "name": "Veloce",
+   "pod": 3
+  },
+  {
+   "id": 16,
+   "name": "Mintly",
+   "pod": 0
+  },
+  {
+   "id": 17,
+   "name": "Ayurvia",
+   "pod": 1
+  },
+  {
+   "id": 18,
+   "name": "Pixelcase",
+   "pod": 2
+  },
+  {
+   "id": 19,
+   "name": "Oakline",
+   "pod": 3
+  },
+  {
+   "id": 20,
+   "name": "Trendora",
+   "pod": 0
+  },
+  {
+   "id": 21,
+   "name": "Beautique",
+   "pod": 3
+  },
+  {
+   "id": 22,
+   "name": "Homenest",
+   "pod": 2
+  },
+  {
+   "id": 23,
+   "name": "Gadgetly",
+   "pod": 0
+  },
+  {
+   "id": 24,
+   "name": "Ethnica",
+   "pod": 2
+  }
+ ],
+ "rules": [
+  {
+   "id": 0,
+   "brand_id": 0,
+   "process": "CS",
+   "cal": "ALL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    0
+   ]
+  },
+  {
+   "id": 1,
+   "brand_id": 0,
+   "process": "ACC",
+   "cal": "NOHOL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    0
+   ]
+  },
+  {
+   "id": 2,
+   "brand_id": 1,
+   "process": "CS",
+   "cal": "NOHOL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    1
+   ]
+  },
+  {
+   "id": 3,
+   "brand_id": 2,
+   "process": "CS",
+   "cal": "NOSUN",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    2
+   ]
+  },
+  {
+   "id": 4,
+   "brand_id": 2,
+   "process": "ACC",
+   "cal": "NOHOL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    2
+   ]
+  },
+  {
+   "id": 5,
+   "brand_id": 3,
+   "process": "CS",
+   "cal": "ALL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    3
+   ]
+  },
+  {
+   "id": 6,
+   "brand_id": 4,
+   "process": "CS",
+   "cal": "NOHOL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    4
+   ]
+  },
+  {
+   "id": 7,
+   "brand_id": 4,
+   "process": "ACC",
+   "cal": "NOHOL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    4
+   ]
+  },
+  {
+   "id": 8,
+   "brand_id": 5,
+   "process": "CS",
+   "cal": "NOSUN",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    5
+   ]
+  },
+  {
+   "id": 9,
+   "brand_id": 6,
+   "process": "CS",
+   "cal": "ALL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    6
+   ]
+  },
+  {
+   "id": 10,
+   "brand_id": 6,
+   "process": "ACC",
+   "cal": "NOHOL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    6
+   ]
+  },
+  {
+   "id": 11,
+   "brand_id": 7,
+   "process": "CS",
+   "cal": "NOHOL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    7
+   ]
+  },
+  {
+   "id": 12,
+   "brand_id": 8,
+   "process": "CS",
+   "cal": "NOSUN",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    8
+   ]
+  },
+  {
+   "id": 13,
+   "brand_id": 8,
+   "process": "ACC",
+   "cal": "NOHOL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    8
+   ]
+  },
+  {
+   "id": 14,
+   "brand_id": 9,
+   "process": "CS",
+   "cal": "ALL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    9
+   ]
+  },
+  {
+   "id": 15,
+   "brand_id": 10,
+   "process": "CS",
+   "cal": "NOHOL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    10
+   ]
+  },
+  {
+   "id": 16,
+   "brand_id": 10,
+   "process": "ACC",
+   "cal": "NOHOL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    10
+   ]
+  },
+  {
+   "id": 17,
+   "brand_id": 11,
+   "process": "CS",
+   "cal": "NOSUN",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    11
+   ]
+  },
+  {
+   "id": 18,
+   "brand_id": 12,
+   "process": "CS",
+   "cal": "ALL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    12
+   ]
+  },
+  {
+   "id": 19,
+   "brand_id": 12,
+   "process": "ACC",
+   "cal": "NOHOL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    12
+   ]
+  },
+  {
+   "id": 20,
+   "brand_id": 13,
+   "process": "CS",
+   "cal": "NOHOL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    13
+   ]
+  },
+  {
+   "id": 21,
+   "brand_id": 14,
+   "process": "CS",
+   "cal": "NOSUN",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    14
+   ]
+  },
+  {
+   "id": 22,
+   "brand_id": 14,
+   "process": "ACC",
+   "cal": "NOHOL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    14
+   ]
+  },
+  {
+   "id": 23,
+   "brand_id": 15,
+   "process": "CS",
+   "cal": "ALL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    15
+   ]
+  },
+  {
+   "id": 24,
+   "brand_id": 16,
+   "process": "CS",
+   "cal": "NOHOL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    16
+   ]
+  },
+  {
+   "id": 25,
+   "brand_id": 16,
+   "process": "ACC",
+   "cal": "NOHOL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    16
+   ]
+  },
+  {
+   "id": 26,
+   "brand_id": 17,
+   "process": "CS",
+   "cal": "NOSUN",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    17
+   ]
+  },
+  {
+   "id": 27,
+   "brand_id": 18,
+   "process": "CS",
+   "cal": "ALL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    18
+   ]
+  },
+  {
+   "id": 28,
+   "brand_id": 18,
+   "process": "ACC",
+   "cal": "NOHOL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    18
+   ]
+  },
+  {
+   "id": 29,
+   "brand_id": 19,
+   "process": "CS",
+   "cal": "NOHOL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    19
+   ]
+  },
+  {
+   "id": 30,
+   "brand_id": 20,
+   "process": "CS",
+   "cal": "ALL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    20,
+    21
+   ]
+  },
+  {
+   "id": 31,
+   "brand_id": 20,
+   "process": "ACC",
+   "cal": "NOHOL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    22
+   ]
+  },
+  {
+   "id": 32,
+   "brand_id": 21,
+   "process": "CS",
+   "cal": "ALL",
+   "min": 1,
+   "mw": 2,
+   "emp_ids": [
+    23,
+    24,
+    25
+   ]
+  },
+  {
+   "id": 33,
+   "brand_id": 22,
+   "process": "CS",
+   "cal": "ALL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    26
+   ]
+  },
+  {
+   "id": 34,
+   "brand_id": 22,
+   "process": "NDR",
+   "cal": "NOSUN",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    27
+   ]
+  },
+  {
+   "id": 35,
+   "brand_id": 23,
+   "process": "CS",
+   "cal": "NOHOL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    28,
+    29
+   ]
+  },
+  {
+   "id": 36,
+   "brand_id": 23,
+   "process": "NDR",
+   "cal": "NOHOL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    19
+   ]
+  },
+  {
+   "id": 37,
+   "brand_id": 24,
+   "process": "CS",
+   "cal": "ALL",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    30,
+    31
+   ]
+  },
+  {
+   "id": 38,
+   "brand_id": 24,
+   "process": "RET",
+   "cal": "NOSUN",
+   "min": 1,
+   "mw": null,
+   "emp_ids": [
+    32
+   ]
+  }
+ ],
+ "leaves": [
+  {
+   "employee_id": 6,
+   "date": "2026-12-13",
+   "type": "L"
+  },
+  {
+   "employee_id": 20,
+   "date": "2026-12-06",
+   "type": "L"
+  },
+  {
+   "employee_id": 21,
+   "date": "2026-12-06",
+   "type": "L"
+  },
+  {
+   "employee_id": 3,
+   "date": "2026-12-10",
+   "type": "CO"
+  },
+  {
+   "employee_id": 24,
+   "date": "2026-12-19",
+   "type": "L"
+  },
+  {
+   "employee_id": 12,
+   "date": "2026-12-24",
+   "type": "L"
+  }
+ ],
+ "holidays": [
+  {
+   "date": "2026-12-25",
+   "name": "Christmas"
+  },
+  {
+   "date": "2027-01-01",
+   "name": "New Year"
+  },
+  {
+   "date": "2027-01-26",
+   "name": "Republic Day"
+  }
+ ]
+}
